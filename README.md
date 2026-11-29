@@ -24,7 +24,7 @@ A studio building AI products and software for clients. I lead the engineering, 
   - **AI assistant**: answers questions using the company's own tickets, projects and documents.
 - **[QuantiPack](https://quantipack.ai)**: AI platform for a New York client that forecasts packaging demand, right-sizes boxes and generates specs from order history. 2026 Packaging Europe Sustainability Awards finalist.
 - **[YTZA](https://www.ytza.com)**: paid AI tool that creates YouTube thumbnails, titles and tags, with a credit system that refunds automatically when a generation fails.
-- **[oneclient](https://oneclient.live)**: one place for agencies, their teams and clients to share projects, tasks, files, messages and invoices.
+- **oneclient**: one place for agencies, their teams and clients to share projects, tasks, files, messages and invoices.
 
 Most of this is client or company code, so it's private. Happy to walk through any of it on a call.
 
