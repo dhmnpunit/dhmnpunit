@@ -2,14 +2,6 @@
 
 I build AI products end to end, from LLM pipelines to the full-stack apps around them. I co-founded [Briidge](https://briidge.one), a small studio that has shipped AI products and software for 10+ clients in the USA and India, and I study Computer Science at IILM University in Gurugram.
 
-<table>
-  <tr>
-    <td align="center" width="33%"><a href="https://flux.tech"><img src="assets/flux.jpg" alt="Flux Technologies website" /></a><br /><sub><b>Flux Technologies</b> · client work</sub></td>
-    <td align="center" width="33%"><a href="https://quantipack.ai"><img src="assets/quantipack.jpg" alt="QuantiPack" /></a><br /><sub><b>QuantiPack</b> · client work</sub></td>
-    <td align="center" width="33%"><a href="https://www.ytza.com"><img src="assets/ytza.jpg" alt="YTZA" /></a><br /><sub><b>YTZA</b> · AI SaaS</sub></td>
-  </tr>
-</table>
-
 ## Experience
 
 **AI Engineer Intern at [Klypp](https://klypp.co)** · Apr – Oct 2026
