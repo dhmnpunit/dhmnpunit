@@ -2,12 +2,6 @@
 
 I build AI products end to end, from LLM pipelines to the full-stack apps around them. I co-founded [Briidge](https://briidge.one), a small studio that has shipped AI products and software for 10+ clients in the USA and India, and I study Computer Science at IILM University in Gurugram.
 
-## Tech I work with
-
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,ts,js,nextjs,react,nodejs,fastapi,tailwind,postgres,supabase,redis,mongodb,docker,azure,aws,vercel,git,linux&perline=9" alt="Python, TypeScript, JavaScript, Next.js, React, Node.js, FastAPI, Tailwind CSS, PostgreSQL, Supabase, Redis, MongoDB, Docker, Azure, AWS, Vercel, Git, Linux" /></a>
-
-**AI:** LLM APIs (Anthropic, OpenAI, Gemini), speech-to-text, structured extraction, AI agents, evals
-
 ## Experience
 
 **Co-founder and AI Engineer at [Briidge](https://briidge.one)** · 2025 – present
@@ -31,6 +25,12 @@ Most of this is client or company code, so it's private. Happy to walk through a
 - **[neuroevolution-car](https://github.com/dhmnpunit/neuroevolution-car)**: a car that teaches itself to drive, with the neural network and genetic algorithm written from scratch.
 - **[NEUTRON_ProVask](https://github.com/dhmnpunit/NEUTRON_ProVask)**: mobile health companion with an AI assistant.
 - **[text-rewriting-assistant](https://github.com/dhmnpunit/text-rewriting-assistant)**: LLM text rewriting with readability scoring and prompt evaluation.
+
+## Tech I work with
+
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,ts,js,nextjs,react,nodejs,fastapi,tailwind,postgres,supabase,redis,mongodb,docker,azure,aws,vercel,git,linux&perline=9" alt="Python, TypeScript, JavaScript, Next.js, React, Node.js, FastAPI, Tailwind CSS, PostgreSQL, Supabase, Redis, MongoDB, Docker, Azure, AWS, Vercel, Git, Linux" /></a>
+
+**AI:** LLM APIs (Anthropic, OpenAI, Gemini), speech-to-text, structured extraction, AI agents, evals
 
 ---
 
