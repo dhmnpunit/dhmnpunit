@@ -2,6 +2,14 @@
 
 I build AI products end to end, from LLM pipelines to the full-stack apps around them. I co-founded [Briidge](https://briidge.one), a small studio that has shipped AI products and software for 10+ clients in the USA and India, and I study Computer Science at IILM University in Gurugram.
 
+<table>
+  <tr>
+    <td align="center" width="33%"><a href="https://flux.tech"><img src="assets/flux.jpg" alt="Flux Technologies website" /></a><br /><sub><b>Flux Technologies</b> · client work</sub></td>
+    <td align="center" width="33%"><a href="https://quantipack.ai"><img src="assets/quantipack.jpg" alt="QuantiPack" /></a><br /><sub><b>QuantiPack</b> · client work</sub></td>
+    <td align="center" width="33%"><a href="https://www.ytza.com"><img src="assets/ytza.jpg" alt="YTZA" /></a><br /><sub><b>YTZA</b> · AI SaaS</sub></td>
+  </tr>
+</table>
+
 ## Experience
 
 **AI Engineer Intern at [Klypp](https://klypp.co)** · Apr – Oct 2026
@@ -28,11 +36,9 @@ A studio building AI products and software for clients. I lead the engineering, 
 
 Most of this is client or company code, so it's private. Happy to walk through any of it on a call.
 
-## Experiments
+## Learning
 
 - **[neuroevolution-car](https://github.com/dhmnpunit/neuroevolution-car)**: a car that teaches itself to drive, with the neural network and genetic algorithm written from scratch.
-- **[NEUTRON_ProVask](https://github.com/dhmnpunit/NEUTRON_ProVask)**: mobile health companion with an AI assistant.
-- **[text-rewriting-assistant](https://github.com/dhmnpunit/text-rewriting-assistant)**: LLM text rewriting with readability scoring and prompt evaluation.
 
 ## Tech I work with
 
