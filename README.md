@@ -4,17 +4,24 @@ I build AI products end to end, from LLM pipelines to the full-stack apps around
 
 ## Experience
 
+**AI Engineer Intern at [Klypp](https://klypp.co)** · Apr – Oct 2026
+
+Klypp is a revenue intelligence platform for sales teams. I worked on:
+- **Call intelligence**: AI that transcribes sales calls and pulls out buyer intent, objections and next steps, so the CRM updates itself after every call.
+- **AI agents with a human in the loop**: drafting follow-up emails, booking meetings and creating proposals, with an approval step before anything goes out.
+- **Ask Klypp**: answering questions about deals in plain English.
+- **Document intelligence**: a pipeline that turns private-equity deal documents into a searchable knowledge base, with every fact traced back to its source.
+
 **Co-founder and AI Engineer at [Briidge](https://briidge.one)** · 2025 – present
 
 A studio building AI products and software for clients. I lead the engineering, from architecture to deployment. Selected work:
 
-- **[Klypp](https://klypp.co)**: revenue intelligence platform for sales teams.
-  - **Call intelligence**: AI that transcribes sales calls and pulls out buyer intent, objections and next steps, so the CRM updates itself after every call.
-  - **AI agents with a human in the loop**: drafting follow-up emails, booking meetings and creating proposals, with an approval step before anything goes out.
-  - **Ask Klypp**: answering questions about deals in plain English.
-  - **Document intelligence**: a pipeline that turns private-equity deal documents into a searchable knowledge base, with every fact traced back to its source.
+- **Flux Technologies**: an IT managed-services firm, with two platforms used by its team and client companies.
+  - **Client portal**: clients see their support tickets, projects, documents and software licences in one place.
+  - **Management portal**: leadership tracks client health, SLAs, team workload and revenue from a single dashboard.
+  - **Integrations**: helpdesk, Microsoft 365 (Planner, SharePoint, Outlook) and CRM data synced into one database, with company single sign-on and role-based access.
+  - **AI assistant**: answers questions using the company's own tickets, projects and documents.
 - **[QuantiPack](https://quantipack.ai)**: AI platform for a New York client that forecasts packaging demand, right-sizes boxes and generates specs from order history. 2026 Packaging Europe Sustainability Awards finalist.
-- **Flux Technologies**: a client portal and an internal management portal for an IT services firm, used by its team and client companies. Brings together helpdesk, Microsoft 365 and CRM data, with an AI assistant that answers from company data.
 - **[YTZA](https://www.ytza.com)**: paid AI tool that creates YouTube thumbnails, titles and tags, with a credit system that refunds automatically when a generation fails.
 - **[oneclient](https://oneclient.live)**: one place for agencies, their teams and clients to share projects, tasks, files, messages and invoices.
 
