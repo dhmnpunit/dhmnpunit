@@ -1,6 +1,6 @@
 # Hi, I'm Punit
 
-I build AI products end to end, from LLM pipelines to the full-stack apps around them. I co-founded [Briidge](https://briidge.one), a small studio that has shipped AI products and software for 10+ clients in the USA and India, and I study Computer Science at IILM University in Gurugram.
+I build AI products end to end, from LLM pipelines to the full-stack apps around them. I co-founded [Briidge](https://briidge.one), a small studio that has shipped AI products and software for 10+ clients in the USA and India. I'm a Computer Science student based in Gurugram, India.
 
 ## Experience
 
