@@ -16,7 +16,8 @@ Klypp is a revenue intelligence platform for sales teams. I worked on:
 
 A studio building AI products and software for clients. I lead the engineering, from architecture to deployment. Selected work:
 
-- **Flux Technologies**: an IT managed-services firm, with two platforms used by its team and client companies.
+- **[Flux Technologies](https://flux.tech)**: an IT and compliance services firm. I built their website and two platforms used by their team and client companies.
+  - **Website**: [flux.tech](https://flux.tech), with service, industry, team and blog pages and meeting booking.
   - **Client portal**: clients see their support tickets, projects, documents and software licences in one place.
   - **Management portal**: leadership tracks client health, SLAs, team workload and revenue from a single dashboard.
   - **Integrations**: helpdesk, Microsoft 365 (Planner, SharePoint, Outlook) and CRM data synced into one database, with company single sign-on and role-based access.
