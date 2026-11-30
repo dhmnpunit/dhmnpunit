@@ -40,4 +40,4 @@ Most of this is client or company code, so it's private. Happy to walk through a
 
 ---
 
-[LinkedIn](https://www.linkedin.com/in/dhmxnpunit/) · [Email](mailto:spunit2025@gmail.com) · [briidge.one](https://briidge.one)
+[LinkedIn](https://www.linkedin.com/in/dhmxnpunit/) · [Email](mailto:work.punit0211@gmail.com) · [briidge.one](https://briidge.one)
