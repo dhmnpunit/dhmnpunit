@@ -2,6 +2,8 @@
 
 I build AI products end to end, from LLM pipelines to the full-stack apps around them. I co-founded [Briidge](https://briidge.one), a small studio that has shipped AI products and software for 10+ clients in the USA and India. I'm a Computer Science student based in Gurugram, India.
 
+Portfolio and case studies: [dhmnpunit.com](https://dhmnpunit.com)
+
 ## Experience
 
 **AI Engineer Intern at [Klypp](https://klypp.co)** · Apr – Oct 2026
@@ -40,4 +42,4 @@ Most of this is client or company code, so it's private. Happy to walk through a
 
 ---
 
-[LinkedIn](https://www.linkedin.com/in/dhmxnpunit/) · [Email](mailto:work.punit0211@gmail.com) · [briidge.one](https://briidge.one)
+[Portfolio](https://dhmnpunit.com) · [LinkedIn](https://www.linkedin.com/in/dhmxnpunit/) · [Email](mailto:work.punit0211@gmail.com) · [briidge.one](https://briidge.one)
